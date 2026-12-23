@@ -1,0 +1,22 @@
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+.ssh/
+id_rsa*
+id_ed25519*
+infrastructure_lab
+infrastructure_lab.pub
+
+# Temporary files
+*.tmp
+*.swp
+*~
